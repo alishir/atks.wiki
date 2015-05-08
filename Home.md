@@ -7,3 +7,5 @@ In this wiki you will find related contents to understanding word meaning and se
 
 [Understanding Natural Language with Deep Neural Networks Using Torch](http://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/)
 
+[Stanford algorithm analyzes sentence sentiment, advances machine learning](http://engineering.stanford.edu/news/stanford-algorithm-analyzes-sentence-sentiment-advances-machine-learning)
+
