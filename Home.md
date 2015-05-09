@@ -2,6 +2,10 @@
 Welcome to the atks wiki!
 In this wiki you will find related contents to understanding word meaning and sentence meaning computationally.
 
+# Semantic Parsing
+Semantic parsing is the process of mapping a **natural-language sentence** into a **formal representation** of its **meaning**. A shallow form of semantic representation is a case-role analysis (a.k.a. a semantic role labeling), which identifies roles such as agent, patient, source, and destination. A deeper semantic analysis provides a representation of the sentence in predicate logic or other formal language which supports **automated reasoning**.
+
+
 ## Resources
 [Learning the meaning behind words ](http://google-opensource.blogspot.com/2013/08/learning-meaning-behind-words.html)
 
