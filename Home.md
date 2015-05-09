@@ -10,6 +10,7 @@ Semantic parsing is the process of mapping a **natural-language sentence** into 
 
 ## Resources
 [Deep Learning for Natural Language Processing (without Magic)](http://nlp.stanford.edu/courses/NAACL2013/)
+
 [Learning the meaning behind words ](http://google-opensource.blogspot.com/2013/08/learning-meaning-behind-words.html)
 
 [Understanding Natural Language with Deep Neural Networks Using Torch](http://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/)
