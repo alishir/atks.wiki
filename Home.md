@@ -8,6 +8,9 @@ Semantic parsing is the process of mapping a **natural-language sentence** into 
 ## Peoples
 [Christopher Manning](http://nlp.stanford.edu/manning/)
 
+## Related Courses
+[CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/)
+
 ## Resources
 [Deep Learning for Natural Language Processing (without Magic)](http://nlp.stanford.edu/courses/NAACL2013/)
 
