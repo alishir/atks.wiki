@@ -10,6 +10,7 @@ Semantic parsing is the process of mapping a **natural-language sentence** into 
 
 ## Related Courses
 [CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/)
+
 [CS224U: Natural Language Understanding](http://web.stanford.edu/class/cs224u/index.html)
 
 ## Resources
